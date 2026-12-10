@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/github-demo.gif" alt="a red, black and white anime fight sequence" width="100%">
+  <img src="assets/github-demo.webp" alt="a red, black and white anime fight sequence" width="100%">
 </p>
 
 <br>
